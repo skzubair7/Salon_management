@@ -1,0 +1,37 @@
+.auth-page {
+  min-height: calc(100vh - 78px);
+  display: flex; align-items: center; justify-content: center;
+  padding: 40px 20px;
+  background: radial-gradient(circle at 50% 0%, rgba(201,161,74,0.06), transparent 60%);
+}
+.auth-card {
+  width: 100%; max-width: 420px;
+  background: var(--ink-soft);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-lg);
+  padding: 44px 38px;
+}
+.auth-mark {
+  width: 48px; height: 48px;
+  border: 1.5px solid var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-display);
+  color: var(--gold);
+  font-size: 1.4rem;
+  margin: 0 auto 24px;
+}
+.auth-title { text-align: center; font-size: 1.8rem; margin-bottom: 6px; }
+.auth-sub { text-align: center; color: var(--ivory-faint); font-size: 0.92rem; margin-bottom: 32px; }
+.auth-switch { text-align: center; margin-top: 24px; color: var(--ivory-dim); font-size: 0.9rem; }
+.auth-switch a { color: var(--gold); font-weight: 700; }
+.auth-demo {
+  margin-top: 22px; padding: 14px 16px;
+  background: var(--ink-raised);
+  border: 1px solid var(--hairline);
+  border-radius: var(--radius-sm);
+  font-size: 0.8rem; color: var(--ivory-faint);
+  text-align: center;
+}
+.auth-demo p { margin: 4px 0; }
+.auth-demo strong { color: var(--gold); }
