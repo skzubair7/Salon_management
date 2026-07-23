@@ -55,7 +55,7 @@ async function seedData() {
           price: 150,
           duration: 20,
           category: 'Shave',
-          image: 'https://images.unsplash.com/photo-1593702288056-f173b1b34c19?w=500&q=80'
+          image: 'https://images.unsplash.com/photo-1532710093739-9470acff878f?w=500&q=80'
         },
         {
           name: 'Hair Colour',
